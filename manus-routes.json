@@ -1,0 +1,18 @@
+{
+  "routes": [
+    { "path": "/", "title": "Billypod Student Innovation" },
+    { "path": "/projects", "title": "Student Projects" },
+    { "path": "/schools", "title": "Schools Reached" },
+    { "path": "/media", "title": "Programme Media" },
+    { "path": "/get-involved", "title": "Get Involved" },
+    { "path": "/innovation", "title": "Home — legacy route" },
+    { "path": "/innovation/approach", "title": "Home — legacy route" },
+    { "path": "/innovation/showcase", "title": "Projects — legacy route" },
+    { "path": "/innovation/resources", "title": "Projects — legacy route" },
+    { "path": "/innovation/impact", "title": "Schools — legacy route" },
+    { "path": "/innovation/schools", "title": "Schools — legacy route" },
+    { "path": "/innovation/classroom-experience", "title": "Media — legacy route" },
+    { "path": "/innovation/get-involved", "title": "Get Involved — legacy route" },
+    { "path": "/technology-education", "title": "Home — legacy route" }
+  ]
+}
